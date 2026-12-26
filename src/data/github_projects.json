@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:35:57.961908Z",
+  "generated_at": "2026-12-26T03:32:42.350531Z",
   "projects": [
     {
       "name": "portfolio-web",
@@ -38,12 +38,7 @@
         "time-series",
         "tsm-infvis"
       ],
-      "readme_images": [
-        "https://raw.githubusercontent.com/snonow/earthquake-realestate-viz/main/visualisations/B1/v1_b1_report_usa_map_state_county.png",
-        "https://raw.githubusercontent.com/snonow/earthquake-realestate-viz/main/visualisations/B1/v2_b1_AK_CA_WY_NJ_eq_vs_re_v2.png",
-        "https://raw.githubusercontent.com/snonow/earthquake-realestate-viz/main/visualisations/B1/v3_b1_re_across_eq_zone_v2.png",
-        "https://raw.githubusercontent.com/snonow/earthquake-realestate-viz/main/visualisations/B2/v2_b2_earthquake_influence_housing.png"
-      ],
+      "readme_images": [],
       "releases": [
         {
           "tag": "v1.0.0",
