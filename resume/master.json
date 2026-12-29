@@ -27,41 +27,45 @@
       "location": { "en": "Luxembourg", "fr": "Luxembourg", "ja": "ルクセンブルク" },
       "tags": ["data", "cloud", "current"],
       "bullets": [
-        { "id": "pwc-de-platform", "text": {
-          "en": "Build and maintain the Azure infrastructure of the team's data and AI platforms (data collection, internal RAG services) with Terraform and Azure DevOps CI/CD",
-          "fr": "Construction et maintien de l'infrastructure Azure des plateformes data et IA de l'équipe (collecte de données, services RAG internes) en Terraform et CI/CD Azure DevOps", "ja": "チームのデータ・AI基盤（データ収集、社内RAGサービス）のAzureインフラを、TerraformとAzure DevOps CI/CDで構築・運用"
-        }, "tags": ["cloud", "iac"] },
-        { "id": "pwc-de-dotnet", "text": {
-          "en": "Support the team's application projects, mostly .NET 6/8, on hosting, deployment and runtime issues",
-          "fr": "Support des projets applicatifs de l'équipe, majoritairement en .NET 6/8, sur l'hébergement, le déploiement et l'exploitation", "ja": "チームのアプリケーション開発（主に.NET 6/8）を、ホスティング・デプロイ・運用の面から支援"
-        }, "tags": ["cloud", "dotnet"] }
+        { "id": "pwc-de-rag", "text": {
+          "en": "Bring a company-wide RAG assistant to production, on the cloud infrastructure side",
+          "fr": "Mise en production d'un assistant RAG à l'échelle de l'entreprise, côté infrastructure cloud", "ja": "全社向けRAGアシスタントの本番化を、クラウドインフラ面から担当"
+        }, "tags": ["ai", "cloud"] },
+        { "id": "pwc-de-collection", "text": {
+          "en": "Took over an automated data collection project end to end, and deliver its results to an internal team",
+          "fr": "Reprise complète d'un projet de collecte automatisée d'informations, mis à disposition d'une équipe interne", "ja": "情報収集を自動化するプロジェクトを全面的に引き継ぎ、社内チームに結果を提供"
+        }, "tags": ["data"] },
+        { "id": "pwc-de-iac", "text": {
+          "en": "Support colleagues on Terraform and infrastructure as code",
+          "fr": "Appui aux collègues sur Terraform et l'infrastructure as code", "ja": "TerraformとInfrastructure as Codeの面で同僚を支援"
+        }, "tags": ["cloud", "iac"] }
       ]
     },
     {
       "id": "pwc-2026",
       "url": "https://www.pwc.lu/",
       "company": { "en": "PwC Luxembourg", "fr": "PwC Luxembourg", "ja": "PwCルクセンブルク" },
-      "role": { "en": "Cloud Infrastructure Intern – Data Science Team", "fr": "Stagiaire Infrastructure Cloud – Équipe Data Science", "ja": "クラウドインフラ インターン – データサイエンスチーム" },
+      "role": { "en": "Data Engineer Trainee – Data Science Team", "fr": "Stagiaire Data Engineer – Équipe Data Science", "ja": "データエンジニア インターン – データサイエンスチーム" },
       "dates": { "en": "Feb. 2026 – Aug. 2026", "fr": "Fév. 2026 – Août 2026", "ja": "2026年2月 – 2026年8月" },
       "location": { "en": "Luxembourg", "fr": "Luxembourg", "ja": "ルクセンブルク" },
       "tags": ["cloud", "ai"],
       "bullets": [
         { "id": "pwc-migration", "text": {
-          "en": "Migrated a manually-built production data platform to a locked-down enterprise Azure tenant, describing its 60+ resources in Terraform",
-          "fr": "Migration d'une plateforme data de production, construite à la main, vers un tenant Azure d'entreprise verrouillé, en décrivant ses 60+ ressources en Terraform", "ja": "手作業で構築された本番データ基盤を、セキュリティ要件の厳しいエンタープライズAzureテナントへ移行し、60以上のリソースをTerraformでコード化"
+          "en": "Described an existing Azure data platform as code with Terraform, for its migration to a new tenant",
+          "fr": "Description en code Terraform d'une plateforme data Azure existante, pour sa migration vers un nouveau tenant", "ja": "既存のAzureデータ基盤を、新しいテナントへの移行に向けてTerraformでコード化"
         }, "tags": ["cloud", "iac"] },
         { "id": "pwc-adf", "text": {
-          "en": "Made releases safe and repeatable: every change now follows the same automated, security-checked path from test to production (Azure DevOps)",
-          "fr": "Fiabilisation des mises en production : chaque changement suit désormais le même circuit automatisé et contrôlé, du test à la production (Azure DevOps)", "ja": "すべての変更がテストから本番まで同じ自動化・セキュリティチェック済みの経路を通る仕組みを整備し、リリースを安全かつ再現可能に（Azure DevOps）"
+          "en": "Standardised the DEV, UAT and PROD deployment pipelines in versioned YAML, with built-in quality and security checks",
+          "fr": "Standardisation des pipelines de déploiement DEV, UAT et PROD en YAML versionné, avec contrôles qualité et sécurité intégrés", "ja": "DEV・UAT・PRODのデプロイパイプラインを、品質・セキュリティチェックを組み込んだYAMLに標準化"
         }, "tags": ["cloud", "cicd"] },
         { "id": "pwc-network", "text": {
-          "en": "Brought the platform's apps and data flows back online after the move (secure private networking)",
-          "fr": "Remise en service des applications et flux de données après la bascule (réseau privé sécurisé)", "ja": "移行後、プラットフォームのアプリケーションとデータフローを復旧（セキュアなプライベートネットワーク）"
-        }, "tags": ["cloud", "network"] },
-        { "id": "pwc-rag", "text": {
-          "en": "Designed and deployed the Azure infrastructure (Terraform) of an internal RAG / agentic-AI services hub, and integrated its back-end and front-end",
-          "fr": "Conception et déploiement de l'infrastructure Azure (Terraform) d'un hub interne de services RAG / IA agentique, et intégration de son back-end et front-end", "ja": "社内RAG／エージェント型AIサービス基盤のAzureインフラ（Terraform）を設計・構築し、バックエンドとフロントエンドを統合"
-        }, "tags": ["ai", "llm"] }
+          "en": "Reconnected and validated Azure Data Factory and Function Apps after the move, from DEV to PROD",
+          "fr": "Reconnexion et validation d'Azure Data Factory et des Function Apps après la migration, de DEV à PROD", "ja": "移行後、Azure Data FactoryとFunction Appsの再接続と検証をDEVからPRODまで実施"
+        }, "tags": ["cloud", "data"] },
+        { "id": "pwc-cost", "text": {
+          "en": "Reviewed cloud logging and reduced its running cost",
+          "fr": "Revue de la journalisation cloud et réduction de son coût", "ja": "クラウドのログ設定を見直し、運用コストを削減"
+        }, "tags": ["cloud"] }
       ]
     },
     {
@@ -69,7 +73,7 @@
       "url": "https://www.kagawa-u.ac.jp/en/",
       "company": { "en": "Kagawa University – Machine Learning Laboratory", "fr": "Université de Kagawa – Laboratoire ML", "ja": "香川大学 機械学習研究室" },
       "role": { "en": "MLOps Technician Intern", "fr": "Stagiaire Technicien MLOps", "ja": "MLOps技術インターン" },
-      "dates": { "en": "Feb. 2025 – Apr. 2025", "fr": "Fév. 2025 – Avr. 2025", "ja": "2025年2月 – 2025年4月" },
+      "dates": { "en": "Feb. 2025 – Mar. 2025", "fr": "Fév. 2025 – Mars 2025", "ja": "2025年2月 – 2025年3月" },
       "location": { "en": "Takamatsu, Japan", "fr": "Takamatsu, Japon", "ja": "日本・高松市" },
       "tags": ["ml", "cloud", "research"],
       "bullets": [
@@ -101,6 +105,19 @@
       "tags": ["industry"],
       "bullets": [
         { "id": "edf-1", "text": { "en": "Technical inspections of safety equipment (SCBA) and maintenance of regulatory documentation", "fr": "Inspections techniques d'équipements de sécurité (SCBA) et maintien de la documentation réglementaire", "ja": "安全装備（自給式呼吸器）の技術点検と規制関連文書の管理" }, "tags": [] }
+      ]
+    },
+    {
+      "id": "signature",
+      "webOnly": true,
+      "summerJob": true,
+      "style": "compact",
+      "company": { "en": "SIGNATURE", "fr": "SIGNATURE", "ja": "SIGNATURE" },
+      "role": { "en": "Road Works Technician", "fr": "Technicien travaux routiers", "ja": "道路工事技術スタッフ" },
+      "dates": { "en": "Jul. 2024", "fr": "Juil. 2024", "ja": "2024年7月" },
+      "tags": ["industry"],
+      "bullets": [
+        { "id": "signature-1", "text": { "en": "Night work on motorway sites: road marking, measurements and quality checks", "fr": "Travail de nuit sur chantiers autoroutiers : marquage au sol, mesures et contrôles qualité", "ja": "高速道路の夜間工事で、路面標示、測定、品質確認を担当" }, "tags": [] }
       ]
     }
   ],
@@ -151,7 +168,7 @@
       "title": { "en": "Data Curation Pipeline & Web Crawling Project", "fr": "Projet Pipeline de Curation de Données et Web Crawling", "ja": "データキュレーション・パイプラインとWebクローリング" },
       "org": { "en": "GenAI Laboratory – BFH", "fr": "Laboratoire GenAI – BFH", "ja": "BFH 生成AI研究室" },
       "dates": { "en": "Sep. 2025 – Feb. 2026", "fr": "Sep. 2025 – Fév. 2026", "ja": "2025年9月 – 2026年2月" },
-      "location": { "en": "Bern, Switzerland", "fr": "Berne, Suisse", "ja": "スイス・ベルン" },
+      "location": { "en": "Biel/Bienne, Switzerland", "fr": "Bienne, Suisse", "ja": "スイス・ビール（ビエンヌ）" },
       "tags": ["ml", "ai", "data", "current"],
       "bullets": [
         { "id": "bfh-llm",   "text": { "en": "Developed an automated system (Python, MongoDB) integrating LLM-calibrated heuristic filtering to extract health-related data from 5 Swiss media sources", "fr": "Développement d'un système automatisé (Python, MongoDB) intégrant un filtrage heuristique calibré par LLM pour isoler des données santé issues de 5 médias suisses", "ja": "LLMで調整したヒューリスティックフィルタにより、スイスの5つのメディアから健康関連データを抽出する自動システムを開発（Python、MongoDB）" }, "tags": ["ai", "llm"] },
@@ -178,7 +195,7 @@
       "degree": { "en": "MSc Engineering (Exchange)", "fr": "MSc Ingénierie (Échange)", "ja": "工学修士課程（交換留学）" },
       "details": { "en": "Transformers, Self-Supervised Learning, Cloud Systems", "fr": "Transformers, Self-Supervised Learning, Cloud Systems", "ja": "Transformer、自己教師あり学習、クラウドシステム" },
       "dates": { "en": "Sep. 2025 – Feb. 2026", "fr": "Sep. 2025 – Fév. 2026", "ja": "2025年9月 – 2026年2月" },
-      "location": { "en": "Bern, Switzerland", "fr": "Berne, Suisse", "ja": "スイス・ベルン" },
+      "location": { "en": "Biel/Bienne, Switzerland", "fr": "Bienne, Suisse", "ja": "スイス・ビール（ビエンヌ）" },
       "tags": ["exchange", "ml", "cloud"]
     },
     {
@@ -214,7 +231,7 @@
   "shokumu": {
     "$comment": "Japanese 職務経歴書 only (resume/templates/shokumu.tex.tmpl). Not shipped to the website.",
     "name": "アルノ・ヴィルヘルム（Arno Wilhelm）",
-    "summary": "PwCルクセンブルクのデータサイエンスチームにて、データエンジニア（正社員）として、データ・AI基盤のAzureインフラをTerraformとAzure DevOpsで構築・運用しています。2026年2月からのインターンシップでは、手作業で構築・運用されてきた本番データ基盤を、セキュリティ要件の厳しいエンタープライズAzureテナントへ移行し、60以上のリソースをコード化（IaC）しました。香川大学でのMLOps研究（論文共著）をはじめ、フランス・スイス・ルクセンブルク・日本で学び働いてきた経験があり、日本語・英語・フランス語でのコミュニケーションが可能です。",
+    "summary": "PwCルクセンブルクのデータサイエンスチームにて、データエンジニア（正社員）として、データ・AI基盤のAzureインフラをTerraformとAzure DevOpsで構築・運用しています。2026年2月からのインターンシップでは、手作業で構築・運用されてきた本番データ基盤を、セキュリティ要件の厳しいエンタープライズAzureテナントへ移行し、インフラをコード化（IaC）しました。香川大学でのMLOps研究（論文共著）をはじめ、フランス・スイス・ルクセンブルク・日本で学び働いてきた経験があり、日本語・英語・フランス語でのコミュニケーションが可能です。",
     "companies": {
       "PwC Luxembourg": "事業内容：監査・税務・アドバイザリー（PwCグローバルネットワークのルクセンブルク法人）",
       "Kagawa University – Machine Learning Laboratory": "国立大学法人 香川大学（香川県高松市）",

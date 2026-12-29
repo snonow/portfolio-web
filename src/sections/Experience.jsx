@@ -5,14 +5,15 @@ import SectionHeading from "../components/SectionHeading";
 import ExternalTextLink from "../components/ExternalTextLink";
 
 const T = {
-  en: { title: "Professional Experience" },
-  fr: { title: "Expérience Professionnelle" },
-  ja: { title: "職務経歴" },
+  en: { title: "Professional Experience", summer: "Summer jobs" },
+  fr: { title: "Expérience Professionnelle", summer: "Jobs d'été" },
+  ja: { title: "職務経歴", summer: "夏季アルバイト" },
 };
 
 const Experience = ({ locale = "en" }) => {
   const t = T[locale] ?? T.en;
-  const items = resume[locale].experience;
+  const items = resume[locale].experience.filter((x) => !x.summerJob);
+  const summerJobs = resume[locale].experience.filter((x) => x.summerJob);
 
   return (
     <section className="mb-24">
@@ -57,6 +58,22 @@ const Experience = ({ locale = "en" }) => {
           </Reveal>
         ))}
       </ol>
+
+      {summerJobs.length > 0 && (
+        <Reveal>
+          <h3 className="mt-10 mb-3 text-sm font-semibold text-slate-900">{t.summer}</h3>
+          <ul className="space-y-2 text-sm text-slate-700">
+            {summerJobs.map((x) => (
+              <li key={x.id} className="flex items-baseline justify-between gap-x-4">
+                <span>
+                  <span className="font-medium">{x.company}</span> — {x.role}. {x.bullets.map((b) => b.text).join(" ")}
+                </span>
+                <time className="shrink-0 text-xs text-slate-500 font-medium">{x.dates}</time>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      )}
     </section>
   );
 };

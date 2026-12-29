@@ -105,7 +105,7 @@ const renderShokumu = (master) => {
 
   // Consecutive roles at the same company share one block.
   const groups = [];
-  for (const x of master.experience) {
+  for (const x of master.experience.filter((x) => !x.summerJob)) {
     const last = groups.at(-1);
     if (last && last.company.en === x.company.en) last.roles.push(x);
     else groups.push({ company: x.company, roles: [x] });
